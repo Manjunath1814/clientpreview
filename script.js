@@ -13,7 +13,7 @@ const pages = {
     home:
         "https://manjunath1814.github.io/neoncasefinal/",
 
-    orders:
+    order:
         "https://manjunath1814.github.io/neoncasefinal/order",
 
     checkout:
