@@ -14,7 +14,7 @@ const pages = {
         "https://manjunath1814.github.io/neoncasefinal/",
 
     orders:
-        "https://manjunath1814.github.io/neoncasefinal/orders",
+        "https://manjunath1814.github.io/neoncasefinal/order",
 
     checkout:
         "https://manjunath1814.github.io/neoncasefinal/checkout",
